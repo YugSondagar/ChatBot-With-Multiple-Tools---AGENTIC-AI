@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+langgraph
+ipykernel
+python-dotenv
+langchain-groq
+arxiv
+wikipedia
